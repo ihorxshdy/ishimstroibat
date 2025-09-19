@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>СтройБат — строительные материалы</title>
+    <meta
+      name="description"
+      content="Шаблон сайта для магазина строительных материалов с упором на заказ через Telegram-бота."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page" data-theme="light">
+      <header class="site-header" data-animate="fade-up">
+        <a class="logo" href="#top" aria-label="СтройБат">
+          <span class="logo__icon" aria-hidden="true">
+            <img src="assets/logo.svg" alt="Логотип СтройБат" />
+          </span>
+          <span class="logo__text">СтройБат</span>
+        </a>
+        <nav class="nav" aria-label="Основная навигация">
+          <button class="nav__toggle" aria-expanded="false" aria-controls="main-menu">
+            <span class="nav__toggle-line"></span>
+            <span class="nav__toggle-line"></span>
+          </button>
+          <ul class="nav__list" id="main-menu">
+            <li><a href="#about">О компании</a></li>
+            <li><a href="#assortment">Ассортимент</a></li>
+            <li><a href="#workflow">Через Telegram</a></li>
+            <li><a href="#contact">Контакты</a></li>
+          </ul>
+        </nav>
+        <a class="header-cta" href="#contact">Связаться</a>
+      </header>
+
+      <main>
+        <section class="hero" id="top">
+          <div class="hero__bg" aria-hidden="true"></div>
+          <div class="hero__content" data-animate="fade-up">
+            <p class="hero__eyebrow">Все для стройки. Все как надо.</p>
+            <h1 class="hero__title">
+              Стройматериалы премиального уровня, с доставкой и заказом в Telegram
+            </h1>
+            <p class="hero__subtitle">
+              Используйте этот шаблон как основу для сайта магазина. Минималистичная
+              эстетика, гибкая структура и готовые блоки помогут адаптировать проект под
+              любой регион и ассортимент.
+            </p>
+            <div class="hero__actions">
+              <a
+                class="button button--primary"
+                href="https://t.me/STROI_BAT_ISHIM_bot"
+                target="_blank"
+                rel="noopener"
+              >
+                <span class="button__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" role="img"><path d="M22 2 2 10.3l5.7 1.8L9.7 21l3.5-4 4.9 3.6L22 2z" /></svg>
+                </span>
+                Заказать через бота
+              </a>
+              <a class="button button--ghost" href="https://t.me/StroiBatIshim72" target="_blank" rel="noopener"
+                >Telegram-канал</a
+              >
+            </div>
+          </div>
+          <div class="hero__visual" data-animate="fade-left">
+            <picture>
+              <source srcset="assets/hero-store.svg" type="image/svg+xml" />
+              <img src="assets/hero-store.svg" alt="Фасад магазина СтройБат" loading="lazy" />
+            </picture>
+          </div>
+        </section>
+
+        <section class="intro" id="about" data-animate="fade-up">
+          <div class="section__heading">
+            <p class="section__eyebrow">О компании</p>
+            <h2>Создано для тех, кто ценит надежность</h2>
+          </div>
+          <div class="intro__grid">
+            <p>
+              «СтройБат» — региональный поставщик строительных материалов в Ишиме. Работаем с
+              оптовыми и розничными заказами, поддерживаем складские остатки и сопроводим весь
+              проект до завершения. Доставка, консультации и подбор решений — в одном окне.
+            </p>
+            <div class="intro__details">
+              <ul class="feature-list" aria-label="Ассортимент">
+                <li>Кровельные материалы</li>
+                <li>Заборы и ограждения</li>
+                <li>Фасадные решения</li>
+                <li>Металлопрокат (трубы, арматура и многое другое)</li>
+                <li>Электрика (провода, лампы, комплектующие)</li>
+                <li>Сыпучие смеси</li>
+                <li>И многое другое!</li>
+              </ul>
+              <p class="intro__note">
+                Работаем как под заказ, так и по наличию со склада. Актуальный прайс-лист и быстрый
+                заказ доступны в Telegram-боте.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section class="assortment" id="assortment">
+          <div class="section__heading" data-animate="fade-up">
+            <p class="section__eyebrow">Ассортимент</p>
+            <h2>Премиальный выбор материалов</h2>
+            <p class="section__subtitle">
+              Заполните карточки своими позициями. Для каждого товара предусмотрено место для
+              описания, стартовой цены и кратких характеристик.
+            </p>
+          </div>
+          <div class="product-grid">
+            <article class="product-card" data-animate="fade-up">
+              <div class="product-card__image product-card__image--roof"></div>
+              <div class="product-card__body">
+                <h3>Профнастил</h3>
+                <p>Профилированные листы для кровли и фасадов, нарезка в размер, кромка герметизирована.</p>
+                <span class="product-card__price">от 375 ₽</span>
+              </div>
+            </article>
+            <article class="product-card" data-animate="fade-up" data-delay="100">
+              <div class="product-card__image product-card__image--fence"></div>
+              <div class="product-card__body">
+                <h3>ОСБ плита</h3>
+                <p>Ориентированно-стружечные плиты для стен, кровель и перекрытий. Толщина от 9 до 22 мм.</p>
+                <span class="product-card__price">от 750 ₽</span>
+              </div>
+            </article>
+            <article class="product-card" data-animate="fade-up" data-delay="200">
+              <div class="product-card__image product-card__image--facade"></div>
+              <div class="product-card__body">
+                <h3>Цемент М500</h3>
+                <p>Портландцемент от проверенных производителей, свежие поставки каждую неделю.</p>
+                <span class="product-card__price">от 340 ₽</span>
+              </div>
+            </article>
+            <article class="product-card" data-animate="fade-up" data-delay="300">
+              <div class="product-card__image product-card__image--mix"></div>
+              <div class="product-card__body">
+                <h3>Сыпучие смеси</h3>
+                <p>Пескобетон, штукатурные составы, самовыравнивающиеся полы и клеевые смеси.</p>
+                <span class="product-card__price">по запросу</span>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="workflow" id="workflow" data-animate="fade-up">
+          <div class="workflow__content">
+            <div class="section__heading">
+              <p class="section__eyebrow">Телеграм-бот</p>
+              <h2>Продажа происходит в несколько кликов</h2>
+              <p class="section__subtitle">
+                Подчеркните цифровую составляющую бизнеса. Блок демонстрирует шаги, которые
+                проходит клиент в Telegram — от запроса до доставки.
+              </p>
+            </div>
+            <ol class="workflow__steps" aria-label="Сценарий работы бота">
+              <li>Перейдите в Telegram-бота и выберите нужную категорию товаров.</li>
+              <li>Получите актуальный прайс-лист и предложенные менеджером альтернативы.</li>
+              <li>Согласуйте доставку или самовывоз, отслеживайте статус прямо в диалоге.</li>
+            </ol>
+            <a
+              class="button button--primary"
+              href="https://t.me/STROI_BAT_ISHIM_bot"
+              target="_blank"
+              rel="noopener"
+            >
+              Запустить бота
+            </a>
+          </div>
+          <div class="workflow__visual" aria-hidden="true" data-animate="fade-left">
+            <div class="messaging-card messaging-card--primary">
+              <p>👋 Здравствуйте! Готовы подобрать материалы для кровли?</p>
+              <span>менее минуты назад</span>
+            </div>
+            <div class="messaging-card messaging-card--ghost">
+              <p>Да! Интересует утеплитель и доставка до объекта.</p>
+              <span>только что</span>
+            </div>
+            <div class="messaging-card messaging-card--primary">
+              <p>Отправили подборку и прайс. Доступна доставка в пятницу.</p>
+              <span>читает…</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="cta" data-animate="fade-up">
+          <div class="cta__wrap">
+            <h2>Готовы адаптировать шаблон под свой бренд?</h2>
+            <p>
+              Скопируйте структуру, замените тексты и визуалы, подключите своего Telegram-бота.
+              Страница уже оптимизирована под мобильные устройства и быстрые релизы.
+            </p>
+            <div class="cta__actions">
+              <a
+                class="button button--primary"
+                href="https://t.me/Leningradstyle72"
+                target="_blank"
+                rel="noopener"
+              >
+                Написать @Leningradstyle72
+              </a>
+              <a class="button button--ghost" href="https://t.me/StroiBatIshim72" target="_blank" rel="noopener"
+                >Канал СтройБат</a
+              >
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer" id="contact">
+        <div class="site-footer__grid" data-animate="fade-up">
+          <div>
+            <h2>Контакты</h2>
+            <p>Тюменская область, г. Ишим<br />ул. Чехова 96Б</p>
+            <div class="contact-list">
+              <a href="tel:+79829213971">+7 (982) 921-39-71</a>
+              <a href="tel:+79044743500">+7 (904) 474-35-00</a>
+              <a href="https://t.me/StroiBatIshim72" target="_blank" rel="noopener">Telegram-канал</a>
+            </div>
+          </div>
+          <div>
+            <h2>Часы работы</h2>
+            <p>Пн–Сб: 09:00–20:00<br />Вс: 10:00–18:00</p>
+            <p class="site-footer__note">
+              Принимаем заявки круглосуточно через бот. Операторы отвечают с 09:00 до 20:00.
+            </p>
+          </div>
+          <div>
+            <h2>Следите за новостями</h2>
+            <a class="social-card" href="https://t.me/StroiBatIshim72" target="_blank" rel="noopener">
+              <span class="social-card__icon" aria-hidden="true"></span>
+              <span>
+                Telegram-канал<br />
+                <small>Каталог, акции и прямые эфиры</small>
+              </span>
+            </a>
+          </div>
+        </div>
+        <p class="site-footer__copyright">
+          © <span data-year></span> СтройБат. Все права защищены.
+        </p>
+      </footer>
+
+      <a
+        class="floating-cta"
+        href="https://t.me/STROI_BAT_ISHIM_bot"
+        target="_blank"
+        rel="noopener"
+        aria-label="Написать в Telegram"
+      >
+        <svg viewBox="0 0 24 24" role="img" aria-hidden="true"><path d="M22 2 2 10.3l5.7 1.8L9.7 21l3.5-4 4.9 3.6L22 2z" /></svg>
+      </a>
+    </div>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>

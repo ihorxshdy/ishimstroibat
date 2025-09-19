@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img">
+  <defs>
+    <radialGradient id="dust" cx="0.4" cy="0.38" r="0.8">
+      <stop offset="0%" stop-color="#d1d3d5" />
+      <stop offset="100%" stop-color="#8f9196" />
+    </radialGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#dust)" />
+  <g fill="#f0f2f4" opacity="0.35">
+    <circle cx="160" cy="100" r="44" />
+    <circle cx="280" cy="150" r="60" />
+    <circle cx="120" cy="220" r="50" />
+  </g>
+  <g opacity="0.7">
+    <path d="M48 180c80-30 150-60 268-18s30 102-40 98-150-24-228-38z" fill="#6d7077" />
+    <path d="M290 80c-20 2-44 36-38 48l78 54c12-4 32-30 24-46z" fill="#b9bcc2" />
+    <path d="M304 82c40-12 64 22 44 44l-36 38" fill="none" stroke="#595d66" stroke-width="10" stroke-linecap="round" />
+  </g>
+</svg>

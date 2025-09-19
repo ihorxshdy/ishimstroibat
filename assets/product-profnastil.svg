@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img">
+  <defs>
+    <linearGradient id="stripe" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1c3c6e" />
+      <stop offset="100%" stop-color="#356ec5" />
+    </linearGradient>
+    <linearGradient id="stripe2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c73f1b" />
+      <stop offset="100%" stop-color="#ff6f34" />
+    </linearGradient>
+    <linearGradient id="stripe3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#147a2c" />
+      <stop offset="100%" stop-color="#32b351" />
+    </linearGradient>
+    <linearGradient id="stripe4" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#bfc8d2" />
+      <stop offset="100%" stop-color="#dfe7f1" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="#fdf6d5" />
+  <g stroke="#0b172f" stroke-width="2" stroke-opacity="0.18">
+    <path fill="url(#stripe3)" d="M0 0h90v300H0z" />
+    <path fill="url(#stripe)" d="M100 0h90v300h-90z" />
+    <path fill="url(#stripe2)" d="M200 0h90v300h-90z" />
+    <path fill="url(#stripe4)" d="M300 0h100v300H300z" />
+  </g>
+</svg>
